@@ -156,15 +156,8 @@
     <section class="bg-[url('images/bg-banner.gif')] bg-repeat h-2"></section>
 
     <!-- Details -->
-    <section class="max-w-7xl mx-auto p-8 overflow-auto">
-        <h1 class="font-heading text-7xl mb-8">Title</h1>
-        <div>
-            <img src="images/blog/blog-img1.jpg" alt="Blog" class="float-start me-8 mb-8 rounded-xl">
-            <div class="text-justify">
-                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Pariatur ducimus voluptatum repellendus velit error incidunt, eius nobis repellat adipisci deleniti, saepe, itaque minus est iure earum! Debitis, quae? In maiores commodi magni et cum sapiente quae ratione porro tempore labore.</p>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo aliquid dolor laborum quos reiciendis, fugiat unde voluptatem quia nesciunt saepe repudiandae! Temporibus ratione ullam explicabo quo sequi in et, officiis accusantium voluptas provident? Reiciendis necessitatibus quo distinctio repellat neque ad ut fuga vitae voluptatum quisquam, maiores, in repudiandae doloribus beatae.</p>
-            </div>
-        </div>
+    <section class="max-w-7xl mx-auto p-8 overflow-auto" id="details">
+        <img class="h-32 w-32 my-16 mx-auto" src="images/system/preloader.gif" alt="Loading">
     </section>
 
     <!-- Footer -->
@@ -207,6 +200,37 @@
 
     <!-- Flowbite script -->
     <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+
+    <!-- HandlebarJS -->
+    <!-- Script -->
+    <script src="https://cdn.jsdelivr.net/npm/handlebars@latest/dist/handlebars.js"></script>
+    <script type="text/x-handlebars-template" id="details-template">
+        {{#with data}}
+        <h1 class="font-heading text-7xl mb-8">{{title}}</h1>
+        <div>
+            <img src="{{imagepath}}" alt="Blog" class="float-start me-8 mb-8 rounded-xl">
+            <div class="text-justify">
+                {{{description}}}
+            </div>
+        </div>
+        {{/with}}
+    </script>
+
+    <!-- Supabase -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="./js/24880233.js"></script>
+    <script src="./js/api/database.js"></script>
+
+    <script>
+        (async function () {
+            const queryString = window.location.search;
+            const urlParams = new URLSearchParams(queryString);
+            const id = urlParams.get("id");
+
+            let data = await fetchDataById(id);
+            renderView("details-template", "details", data);
+        })()
+    </script>
 </body>
 
 </html>
