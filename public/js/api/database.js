@@ -39,3 +39,66 @@ async function subscribe(email) {
     const { error } = await client.from("subscriptions").insert({ email });
     if (error) throw error;
 }
+
+async function fetchTestimonials() {
+    const { data, error } = await client.from("testimonials")
+        .select(
+            `
+            *,
+            user:users!testimonials_author_id_fkey(*)
+            `,
+        );
+
+    if (error) {
+        console.error(error);
+        return [];
+    }
+
+    return (data ?? []).map(({user, ...info}) => ({
+        ...info,
+        name: user?.name ?? "Anonymous",
+        email: user?.email ?? null,
+    }));
+}
+
+async function fetchCategoriesByTypes(type = "gallery") {
+    const { data, error } = await client.from("categories")
+        .select()
+        .eq("type", type)
+
+    if (error) {
+        console.error(error)
+        return []
+    }
+
+    return data;
+}
+
+async function fetchBlogsByCategory(categoryId = "All") {
+    const safeCategoryId = Number(categoryId);
+    
+    let query = client.from("information")
+        .select(
+            `
+            id, title, category_id, author_id, thumbpath, summary, created_at,
+            author:users!information_author_id_fkey(id, name),
+            category:categories!information_category_id_fkey!inner(id, name, type),
+            comments:comments!comments_blog_id_fkey(id)
+            `
+        )
+        .eq("category.type", "blogs")
+        .order("created_at", { ascending: false })
+
+    if (!Number.isNaN(safeCategoryId) && safeCategoryId > 0) {
+        query = query.eq("category_id", safeCategoryId)
+    }
+
+    const { data, error } = await query;
+
+    if (error) {
+        console.error(error);
+        return []
+    }
+
+    return data;
+}
