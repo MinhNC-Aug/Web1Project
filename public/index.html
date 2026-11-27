@@ -22,40 +22,40 @@
     <!-- Style -->
     <style type="text/tailwindcss">
         @theme {
-                --font-heading: "Changa One", cursive;
-                --font-body: "Trebuchet MS", Arial, Helvetica, sans-serif;
-            }
+        --font-heading: "Changa One", cursive;
+        --font-body: "Trebuchet MS", Arial, Helvetica, sans-serif;
+      }
 
-            @layer base {
-                body {
-                    @apply font-body;
-                }
+      @layer base {
+        body {
+          @apply font-body;
+        }
 
-                h1,
-                h2,
-                h3,
-                h4,
-                h5,
-                h6,
-                nav a {
-                    @apply font-heading;
-                }
-            }
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6,
+        nav a {
+          @apply font-heading;
+        }
+      }
 
-            @layer components {
-                .active {
-                    @apply text-cyan-600!;
-                }
+      @layer components {
+        .active {
+          @apply text-cyan-600!;
+        }
 
-                footer .active {
-                    @apply text-pink-300!;
-                }
+        footer .active {
+          @apply text-pink-300!;
+        }
 
-                .read-more {
-                    @apply text-cyan-600! underline text-sm;
-                }
-            }
-        </style>
+        .read-more {
+          @apply text-cyan-600! underline text-sm;
+        }
+      }
+    </style>
 </head>
 
 <body>
@@ -230,34 +230,31 @@
 
     <!-- Products with 4 columns -->
     <section class="max-w-7xl mx-auto py-16 grid grid-cols-2 md:grid-cols-4 gap-8 px-8" id="products">
-        <img class="h-24 w-24 my-8 mx-auto" src="images/system/preloader.gif" alt="Loading">
-        <img class="h-24 w-24 my-8 mx-auto" src="images/system/preloader.gif" alt="Loading">
-        <img class="h-24 w-24 my-8 mx-auto" src="images/system/preloader.gif" alt="Loading">
-        <img class="h-24 w-24 my-8 mx-auto" src="images/system/preloader.gif" alt="Loading">
+        <img class="h-24 w-24 my-8 mx-auto" src="images/system/preloader.gif" alt="Loading" />
+        <img class="h-24 w-24 my-8 mx-auto" src="images/system/preloader.gif" alt="Loading" />
+        <img class="h-24 w-24 my-8 mx-auto" src="images/system/preloader.gif" alt="Loading" />
+        <img class="h-24 w-24 my-8 mx-auto" src="images/system/preloader.gif" alt="Loading" />
     </section>
 
     <!-- About Us with 2 columns -->
     <section class="w-full bg-pink-300 text-neutral-800 py-16 px-8">
         <div class="flex flex-col md:grid md:grid-cols-[7fr_3fr] gap-8 max-w-7xl mx-auto">
-            <div>
-                <h1 class="text-7xl text-white font-heading">About us</h1>
-                <img src="images/icon-about.png" alt="About" class="float-start m-8">
-                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsum, numquam.</p>
-                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Laboriosam fugit placeat deserunt corrupti
-                    aut molestiae perspiciatis est nihil asperiores nesciunt in, modi illo quasi. Vel fugiat iste cumque
-                    culpa quibusdam perferendis, nisi ab perspiciatis omnis quisquam rem non quidem voluptatibus vitae
-                    saepe atque tenetur, nobis deleniti necessitatibus tempora! Doloremque, ducimus. <a
-                        href="details.html" class="read-more">Read more...</a></p>
+            <div id="aboutus">
+                <img class="h-24 w-24 my-8 mx-auto" src="images/system/preloader.gif" alt="Loading" />
             </div>
             <div class="border-3 border-dashed rounded-xl border-neutral-800 p-4">
-                <h1 class="text-3xl text-white font-heading text-center mb-4">Newsletter<br>Sign Up</h1>
+                <h1 class="text-3xl text-white font-heading text-center mb-4">
+                    Newsletter<br />Sign Up
+                </h1>
                 <form action="#" onsubmit="signup(event)">
                     <label for="email">Please, write an e-mail:</label>
                     <input type="email" id="email"
                         class="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block w-full px-3 py-2.5 shadow-xs placeholder:text-body"
                         placeholder="john.doe@company.com" required />
                     <button type="submit"
-                        class="text-white bg-dark box-border border border-transparent hover:bg-dark-strong focus:ring-4 focus:ring-neutral-tertiary shadow-xs font-medium leading-5 rounded-base text-2xl px-4 py-2.5 mt-2 float-end focus:outline-none font-heading">SUBSCRIBE</button>
+                        class="text-white bg-dark box-border border border-transparent hover:bg-dark-strong focus:ring-4 focus:ring-neutral-tertiary shadow-xs font-medium leading-5 rounded-base text-2xl px-4 py-2.5 mt-2 float-end focus:outline-none font-heading">
+                        SUBSCRIBE
+                    </button>
                 </form>
             </div>
         </div>
@@ -267,9 +264,9 @@
     <section class="max-w-7xl mx-auto py-16 px-8">
         <h1 class="font-heading text-7xl mb-8">News</h1>
         <div class="flex flex-col md:grid md:grid-cols-3 gap-8" id="news">
-            <img class="h-16 w-16 my-8 mx-auto" src="images/system/preloader.gif" alt="Loading">
-            <img class="h-16 w-16 my-8 mx-auto" src="images/system/preloader.gif" alt="Loading">
-            <img class="h-16 w-16 my-8 mx-auto" src="images/system/preloader.gif" alt="Loading">
+            <img class="h-16 w-16 my-8 mx-auto" src="images/system/preloader.gif" alt="Loading" />
+            <img class="h-16 w-16 my-8 mx-auto" src="images/system/preloader.gif" alt="Loading" />
+            <img class="h-16 w-16 my-8 mx-auto" src="images/system/preloader.gif" alt="Loading" />
         </div>
     </section>
 
@@ -308,11 +305,14 @@
                 </li>
             </ul>
         </nav>
-        <div class="text-center">Copyright &copy; 2026 by 24880233 Nguyen Cao Minh</div>
+        <div class="text-center">
+            Copyright &copy; 2026 by 24880233 Nguyen Cao Minh
+        </div>
     </footer>
 
     <!-- Toast -->
-    <div id="toast-container" class="fixed inset-0 z-50 flex flex-col items-end justify-start gap-3 pointer-events-none p-4">
+    <div id="toast-container"
+        class="fixed inset-0 z-50 flex flex-col items-end justify-start gap-3 pointer-events-none p-4">
         <div id="toast-success"
             class="hidden flex items-center w-full max-w-sm p-4 text-body bg-neutral-primary-soft rounded-base shadow-xs border border-default pointer-events-auto"
             role="alert">
@@ -325,7 +325,9 @@
                 </svg>
                 <span class="sr-only">Check icon</span>
             </div>
-            <div class="ms-3 text-sm font-normal toast-message">Item moved successfully.</div>
+            <div class="ms-3 text-sm font-normal toast-message">
+                Item moved successfully.
+            </div>
             <button type="button"
                 class="ms-auto flex items-center justify-center text-body hover:text-heading bg-transparent box-border border border-transparent hover:bg-neutral-secondary-medium focus:ring-4 focus:ring-neutral-tertiary font-medium leading-5 rounded text-sm h-8 w-8 focus:outline-none"
                 aria-label="Close">
@@ -349,7 +351,9 @@
                 </svg>
                 <span class="sr-only">Warning icon</span>
             </div>
-            <div class="ms-3 text-sm font-normal toast-message">Improve password difficulty.</div>
+            <div class="ms-3 text-sm font-normal toast-message">
+                Improve password difficulty.
+            </div>
             <button type="button"
                 class="ms-auto flex items-center justify-center text-body hover:text-heading bg-transparent box-border border border-transparent hover:bg-neutral-secondary-medium focus:ring-4 focus:ring-neutral-tertiary font-medium leading-5 rounded text-sm h-8 w-8 focus:outline-none"
                 aria-label="Close">
@@ -371,38 +375,49 @@
     <script src="https://cdn.jsdelivr.net/npm/handlebars@latest/dist/handlebars.js"></script>
     <!-- Products -->
     <script type="text/x-handlebars-template" id="products-template">
-        {{#each data}}
+      {{#each data}}
         <div class="block max-w-sm">
-            <a href="details.html?id={{id}}">
-                <img src="{{thumbpath}}" alt="{{title}}" class="mx-auto">
-            </a>
-            <div class="text-center">
-                <h2 class="mt-3 text-3xl font-semibold tracking-tight text-heading">
-                    <a href="details.html?id={{id}}">{{title}}</a>
-                </h2>
-                <p class="text-sm py-4">{{summary}}</p>
-                <a href="details.html?id={{id}}" class="read-more">Read more</a>
-            </div>
+          <a href="details.html?id={{id}}">
+            <img src="{{thumbpath}}" alt="{{title}}" class="mx-auto" />
+          </a>
+          <div class="text-center">
+            <h2 class="mt-3 text-3xl font-semibold tracking-tight text-heading">
+              <a href="details.html?id={{id}}">{{title}}</a>
+            </h2>
+            <p class="text-sm py-4">{{summary}}</p>
+            <a href="details.html?id={{id}}" class="read-more">Read more</a>
+          </div>
         </div>
-        {{/each}}
+      {{/each}}
     </script>
     <!-- News -->
     <script type="text/x-handlebars-template" id="news-template">
-        {{#each data}}
+      {{#each data}}
         <div class="grid grid-cols-[2.5fr_7.5fr] gap-4">
-                <div>
-                    <div class="bg-lime-400 text-white font-heading rounded-2xl text-center text-3xl p-4">{{month}}<br>{{day}}
-                    </div>
-                </div>
-                <div>
-                    <h2 class="text-2xl font-heading hover:highlight">
-                        <a href="details.html?id={{id}}">{{title}}</a>
-                    </h2>
-                    <p>{{summary}}</p>
-                    <a href="details.html?id={{id}}" class="read-more">Read more</a>
-                </div>
+          <div>
+            <div
+              class="bg-lime-400 text-white font-heading rounded-2xl text-center text-3xl p-4"
+            >{{month}}<br />{{day}}
             </div>
-        {{/each}}
+          </div>
+          <div>
+            <h2 class="text-2xl font-heading hover:highlight">
+              <a href="details.html?id={{id}}">{{title}}</a>
+            </h2>
+            <p>{{summary}}</p>
+            <a href="details.html?id={{id}}" class="read-more">Read more</a>
+          </div>
+        </div>
+      {{/each}}
+    </script>
+    <!-- About Us -->
+    <script id="aboutus-template" type="text/x-handlebars-template">
+      {{#each data}}
+        <h1 class="text-7xl text-white font-heading">{{title}}</h1>
+        <img src="images/icon-about.png" alt="About" class="float-start m-8" />
+        <p>{{{summary}}}</p>
+        <a href="about.html" class="read-more">Read more...</a>
+      {{/each}}
     </script>
 
     <!-- Supabase -->
@@ -413,20 +428,25 @@
 
     <script>
         (async function () {
-            let products = await fetchDataByTypes();
-            renderView("products-template", "products", products)
+            let allData = await fetchDataByTypes(["products", "news", "aboutus"]);
 
-            let news = await fetchDataByTypes(["news"]);
+            const products = allData.filter((item) => item.type === "products");
+            const news = allData.filter((item) => item.type === "news");
+            const aboutus = allData.filter((item) => item.type === "aboutus");
+
             let newsWithDate = news.map((n) => {
                 const d = new Date(n.created_at);
                 return {
                     ...n,
                     day: d.getDate(),
-                    month: d.toLocaleString("default", { month: "short" })
-                }
-            })
+                    month: d.toLocaleString("default", { month: "short" }),
+                };
+            });
+
+            renderView("products-template", "products", products);
             renderView("news-template", "news", newsWithDate);
-        })()
+            renderView("aboutus-template", "aboutus", aboutus);
+        })();
 
         async function signup(e) {
             e.preventDefault();
@@ -434,17 +454,16 @@
             try {
                 const form = e.target;
 
-                const email = form.querySelector('#email').value;
+                const email = form.querySelector("#email").value;
                 await subscribe(email);
 
-                showToast("success", "Your email has been saved successfully!")
+                showToast("success", "Your email has been saved successfully!");
             } catch (err) {
-                console.error(err)
-                showToast("warning", err.message)
+                console.error(err);
+                showToast("warning", err.message);
             }
         }
     </script>
-
 </body>
 
 </html>
