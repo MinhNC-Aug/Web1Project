@@ -118,11 +118,14 @@
                     d="m21 21-3.5-3.5M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z" />
                 </svg>
               </div>
-              <input
-                type="text"
-                id="input-group-1"
-                class="block w-full ps-4 pe-3 py-2.5 bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-full focus:ring-brand focus:border-brand px-2.5 py-2 shadow-xs placeholder:text-body"
-                placeholder="Search" />
+              <form action="search.html">
+                <input
+                  type="text"
+                  id="input-group-1"
+                  name="keyword"
+                  class="block w-full ps-4 pe-3 py-2.5 bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-full focus:ring-brand focus:border-brand px-2.5 py-2 shadow-xs placeholder:text-body"
+                  placeholder="Search" />
+              </form>
             </div>
             <button
               data-collapse-toggle="navbar-search"
@@ -168,11 +171,14 @@
                     d="m21 21-3.5-3.5M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z" />
                 </svg>
               </div>
-              <input
-                type="text"
-                id="input-group-1"
-                class="block w-full ps-4 pe-3 py-2.5 bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-full focus:ring-brand focus:border-brand px-2.5 py-2 shadow-xs placeholder:text-body"
-                placeholder="Search" />
+              <form action="search.html">
+                <input
+                  type="text"
+                  id="input-group-1"
+                  name="keyword"
+                  class="block w-full ps-4 pe-3 py-2.5 bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-full focus:ring-brand focus:border-brand px-2.5 py-2 shadow-xs placeholder:text-body"
+                  placeholder="Search" />
+              </form>
             </div>
             <ul
               class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-default rounded-base bg-neutral-secondary-soft md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-neutral-primary">
@@ -215,15 +221,25 @@
               <li>
                 <a
                   href="register.html"
-                  class="block py-2 px-3 text-heading rounded hover:bg-transparent md:border-0 md:hover:text-cyan-600! md:p-0 md:dark:hover:bg-transparent"
+                  class="block py-2 px-3 text-heading rounded hover:bg-transparent md:border-0 md:hover:text-cyan-600! md:p-0 md:dark:hover:bg-transparent isLogout"
                   >Register</a
+                >
+                <a
+                  href="#"
+                  class="block py-2 px-3 text-heading rounded hover:bg-transparent md:border-0 md:hover:text-cyan-600! md:p-0 md:dark:hover:bg-transparent isLogin"
+                  >Profile</a
                 >
               </li>
               <li>
                 <a
                   href="login.html"
-                  class="block py-2 px-3 text-heading rounded hover:bg-transparent md:border-0 md:hover:text-cyan-600! md:p-0 md:dark:hover:bg-transparent"
+                  class="block py-2 px-3 text-heading rounded hover:bg-transparent md:border-0 md:hover:text-cyan-600! md:p-0 md:dark:hover:bg-transparent isLogout"
                   >Login</a
+                >
+                <a
+                  href="#"
+                  class="block py-2 px-3 text-heading rounded hover:bg-transparent md:border-0 md:hover:text-cyan-600! md:p-0 md:dark:hover:bg-transparent isLogin logout-btn"
+                  >Logout</a
                 >
               </li>
             </ul>
@@ -303,15 +319,25 @@
           <li>
             <a
               href="register.html"
-              class="block py-2 px-3 text-white rounded hover:bg-transparent md:border-0 md:hover:text-pink-300! md:p-0 md:dark:hover:bg-transparent"
+              class="block py-2 px-3 text-white rounded hover:bg-transparent md:border-0 md:hover:text-pink-300! md:p-0 md:dark:hover:bg-transparent isLogout"
               >Register</a
+            >
+            <a
+              href="#"
+              class="block py-2 px-3 text-white rounded hover:bg-transparent md:border-0 md:hover:text-pink-300! md:p-0 md:dark:hover:bg-transparent isLogin"
+              >Profile</a
             >
           </li>
           <li>
             <a
               href="login.html"
-              class="block py-2 px-3 text-white rounded hover:bg-transparent md:border-0 md:hover:text-pink-300! md:p-0 md:dark:hover:bg-transparent"
+              class="block py-2 px-3 text-white rounded hover:bg-transparent md:border-0 md:hover:text-pink-300! md:p-0 md:dark:hover:bg-transparent isLogout"
               >Login</a
+            >
+            <a
+              href="#"
+              class="block py-2 px-3 text-white rounded hover:bg-transparent md:border-0 md:hover:text-pink-300! md:p-0 md:dark:hover:bg-transparent isLogin logout-btn"
+              >Logout</a
             >
           </li>
         </ul>
