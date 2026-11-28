@@ -15,14 +15,17 @@ function renderView(templateId, viewId, data) {
 async function handleUpdateProfile(e) {
     e.preventDefault();
 
-    const name = document.querySelector("#crud-modal #name").value;
-    const id = document.querySelector("#crud-modal #id").value;
-    const message = document.querySelector("#crud-modal #message")
+    const modal = document.querySelector("#crud-modal");
+    if (!modal) return;
+
+    const name = modal.querySelector("#name").value;
+    const id = modal.querySelector("#id").value;
+    const message = modal.querySelector("#message");
 
     try {
         await updateUserProfile(id, name);
-        message.innerText = ""
-        document.querySelector("#crud-modal #close-btn").click();
+        message.innerText = "";
+        modal.querySelector("[data-modal-hide]").click();
     } catch (error) {
         console.error(error)
         message.innerText = error.message;

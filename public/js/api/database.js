@@ -241,11 +241,18 @@ async function initAuthUI(session) {
         .querySelectorAll(".isLogin")
         .forEach((item) => item.classList.toggle("hidden", !isLogin));
 
+    if (!session?.user) return;
+
     const { id, email } = session.user;
+    const modal = document.querySelector("#crud-modal");
+    if (!modal) return;
+
+    if (!modal.querySelector("#email")) return;
+
     const profile = await fetchUserProfile(id);
-    document.querySelector("#crud-modal #email").value = email;
-    document.querySelector("#crud-modal #name").value = profile?.name;
-    document.querySelector("#crud-modal #id").value = id;
+    modal.querySelector("#email").value = email;
+    modal.querySelector("#name").value = profile?.name ?? "";
+    modal.querySelector("#id").value = id;
 }
 
 async function fetchUserProfile(id) {
